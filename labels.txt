@@ -1,0 +1,7 @@
+0 basketball
+1 volleyball
+2 American football
+3 soccer/football
+4 pickleball
+5 tennis/padel
+6 table tennis
