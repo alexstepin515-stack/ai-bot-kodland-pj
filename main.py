@@ -2,7 +2,7 @@ import telebot
 from bot_logic import gen_pass, gen_emodji, flip_coin  # Импортируем функции из bot_logic
 import model  # Импортируем модуль model для работы с моделью
 # Замени 'TOKEN' на токен твоего бота
-bot = telebot.TeleBot("9014711126:AAGrjs8NScjdwIPd5sZc5h1VKePK5vTR3Jw")
+bot = telebot.TeleBot("token")
 
 @bot.message_handler(commands=['start'])
 def send_welcome(message):
